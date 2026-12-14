@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tercer Workshop de Investigación y Modelamiento en Materiales en Condiciones Extremas — IMMCE 2027, Chile.">
+<meta name="theme-color" content="#071629">
+<title>IMMCE 2027 | Materials under Extreme Conditions</title>
+<style>
+:root{--navy:#071629;--navy2:#0b223b;--blue:#123b59;--cyan:#20bfcb;--ice:#a4e8ec;--paper:#f3f6fa;--ink:#102337;--muted:#617387;--line:#dce5ed;--white:#fff;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(7,22,41,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(164,232,236,.15);color:#fff}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.08em;font-size:1.3rem}.brand-mark{width:38px;height:38px;border:1px solid var(--cyan);border-radius:11px;display:grid;place-items:center;color:var(--cyan);font-size:.78rem;letter-spacing:0}.brand small{display:block;font-size:.58rem;color:#a9bdce;letter-spacing:.16em;font-weight:600}.navlinks{display:flex;align-items:center;gap:22px;font-size:.84rem;color:#d8e5ee}.navlinks a:hover{color:var(--ice)}.nav-actions{display:flex;gap:10px;align-items:center}.lang{background:transparent;color:#fff;border:1px solid #496176;border-radius:999px;padding:8px 12px;cursor:pointer}.menu{display:none;background:none;border:1px solid #496176;color:#fff;border-radius:8px;padding:8px 10px}
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(ellipse at 80% 35%,rgba(32,191,203,.2),transparent 35%),linear-gradient(115deg,#071629 5%,#0b223b 58%,#123b59 100%);min-height:620px;display:flex;align-items:center}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(164,232,236,.14);border-radius:50%;width:620px;height:620px;right:-90px;top:-90px}.hero:after{width:440px;height:440px;right:0;top:0;border-color:rgba(32,191,203,.22)}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:40px;padding:88px 0}.eyebrow{color:var(--ice);font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;font-weight:750}.hero h1{font-size:clamp(2.8rem,6vw,5.4rem);line-height:.98;letter-spacing:-.055em;margin:20px 0 18px}.hero h1 span{color:var(--cyan)}.hero h2{font-size:clamp(1.1rem,2vw,1.55rem);font-weight:500;color:#d7e6f0;max-width:650px;margin:0 0 22px}.hero p{color:#aebfce;max-width:590px}.hero-meta{display:flex;gap:24px;flex-wrap:wrap;margin:28px 0 32px;color:#d6e5ef;font-size:.9rem}.hero-meta b{color:#fff;display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:7px;font-weight:750;font-size:.9rem;border:1px solid transparent;transition:.2s}.btn-primary{background:var(--cyan);color:#04202d}.btn-primary:hover{background:#70e0e6;transform:translateY(-2px)}.btn-outline{border-color:#7893a9;color:#fff}.btn-outline:hover{border-color:var(--ice);color:var(--ice)}
+.visual{height:390px;position:relative;display:grid;place-items:center}.orb{width:280px;height:280px;border-radius:50%;position:relative;background:radial-gradient(circle at 35% 30%,rgba(164,232,236,.75),rgba(32,191,203,.2) 18%,rgba(18,59,89,.12) 48%,transparent 70%);filter:drop-shadow(0 0 35px rgba(32,191,203,.25))}.orb:before,.orb:after{content:"";position:absolute;inset:22px;border:1px solid rgba(164,232,236,.7);border-radius:50%;transform:rotateX(68deg) rotateZ(25deg)}.orb:after{transform:rotateX(68deg) rotateZ(-55deg)}.atom{position:absolute;width:11px;height:11px;background:var(--ice);border-radius:50%;box-shadow:0 0 18px var(--cyan)}.a1{top:40px;left:125px}.a2{top:130px;right:15px}.a3{bottom:55px;left:50px}.a4{bottom:35px;right:90px}.a5{top:95px;left:15px}.visual-label{position:absolute;bottom:18px;right:5px;color:#91b2c6;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase}
+.section{padding:88px 0}.section-soft{background:var(--paper)}.section-dark{background:var(--navy);color:#fff}.section-head{max-width:720px;margin-bottom:38px}.kicker{color:#079aa8;font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.section-dark .kicker{color:var(--cyan)}h2.section-title{font-size:clamp(2rem,4vw,3.15rem);letter-spacing:-.04em;line-height:1.08;margin:12px 0 16px}.lead{font-size:1.08rem;color:var(--muted)}.section-dark .lead{color:#b5c7d5}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}.about-panel{background:linear-gradient(145deg,#0b223b,#123b59);color:#fff;padding:32px;border-radius:16px;position:relative;overflow:hidden}.about-panel:after{content:"IMMCE";position:absolute;right:-12px;bottom:-42px;font-size:5.6rem;font-weight:900;color:rgba(164,232,236,.07)}.about-panel h3{margin:0 0 12px;font-size:1.3rem}.about-panel p{color:#c5d6e2;position:relative;z-index:1}.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.topic{border:1px solid var(--line);border-radius:12px;padding:22px;background:#fff;min-height:160px}.topic .num{color:#0aa6b3;font-size:.75rem;font-weight:850;letter-spacing:.12em}.topic h3{font-size:1.05rem;margin:12px 0 7px}.topic p{color:var(--muted);font-size:.9rem;margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid rgba(164,232,236,.16);background:#0b223b;border-radius:12px;padding:24px}.card-icon{width:42px;height:42px;border-radius:10px;background:rgba(32,191,203,.12);color:var(--cyan);display:grid;place-items:center;font-size:1.1rem}.card h3{margin:17px 0 7px}.card p{margin:0;color:#aebfce;font-size:.91rem}
+.placeholder{border:1px dashed #9bb0c1;border-radius:12px;padding:28px;text-align:center;color:var(--muted);background:rgba(255,255,255,.55)}.section-dark .placeholder{border-color:#496176;color:#b5c7d5;background:rgba(255,255,255,.03)}.placeholder strong{display:block;color:inherit;margin-bottom:5px}
+.cta{background:linear-gradient(110deg,#0b223b,#123b59);border-radius:18px;padding:38px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:24px}.cta h2{margin:0 0 8px;font-size:2rem}.cta p{margin:0;color:#c0d1df}
+footer{background:#04101e;color:#b4c5d3;padding:48px 0 24px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}.footer-brand{font-size:1.35rem;color:#fff;font-weight:850;letter-spacing:.08em}.footer-grid h4{color:#fff;margin:0 0 12px}.footer-grid p,.footer-grid a{font-size:.88rem;color:#a9bac8}.footer-links{display:grid;gap:7px}.copyright{border-top:1px solid #203448;margin-top:32px;padding-top:18px;font-size:.78rem;color:#8297a9;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.notice{font-size:.82rem;color:#617387;margin-top:16px}
+@media(max-width:900px){.navlinks{display:none;position:absolute;left:0;right:0;top:76px;background:#071629;padding:20px 24px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid #294158}.navlinks.open{display:flex}.menu{display:block}.hero-grid,.about-grid{grid-template-columns:1fr}.hero{min-height:auto}.hero-grid{padding:72px 0 50px}.visual{height:290px}.orb{width:220px;height:220px}.topics,.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.wrap{width:min(var(--max),calc(100% - 32px))}.nav{height:68px}.brand{font-size:1.08rem}.brand-mark{width:34px;height:34px}.navlinks{top:68px}.hero-grid{padding:62px 0 40px}.hero h1{font-size:3.1rem}.visual{height:230px}.orb{width:185px;height:185px}.section{padding:64px 0}.topics,.cards,.footer-grid{grid-template-columns:1fr}.cta{padding:27px;align-items:flex-start;flex-direction:column}.copyright{flex-direction:column}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="IMMCE 2027 inicio"><span class="brand-mark">IM</span><span>IMMCE<small>WORKSHOP · 2027</small></span></a>
+    <nav class="navlinks" id="navlinks">
+      <a href="#evento" data-es="El evento" data-en="The event">El evento</a>
+      <a href="#tematicas" data-es="Temáticas" data-en="Topics">Temáticas</a>
+      <a href="#programa" data-es="Programa" data-en="Program">Programa</a>
+      <a href="#ponentes" data-es="Ponentes" data-en="Speakers">Ponentes</a>
+      <a href="#participar" data-es="Participar" data-en="Attend">Participar</a>
+      <a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a>
+    </nav>
+    <div class="nav-actions"><button class="lang" id="langBtn" type="button" aria-label="Change language">EN</button><button class="menu" id="menuBtn" type="button" aria-label="Abrir menú">☰</button></div>
+  </div>
+</header>
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow" data-es="Tercer Workshop · Chile · 2027" data-en="Third Workshop · Chile · 2027">Tercer Workshop · Chile · 2027</div>
+      <h1>IMMCE<span> 2027</span></h1>
+      <h2 data-es="Investigación y Modelamiento en Materiales en Condiciones Extremas" data-en="Research and Modeling of Materials under Extreme Conditions">Investigación y Modelamiento en Materiales en Condiciones Extremas</h2>
+      <p data-es="Un espacio de encuentro para compartir avances, metodologías y nuevas perspectivas en ciencia de materiales, experimentación y modelamiento computacional." data-en="A meeting space to share advances, methodologies and new perspectives in materials science, experimentation and computational modeling.">Un espacio de encuentro para compartir avances, metodologías y nuevas perspectivas en ciencia de materiales, experimentación y modelamiento computacional.</p>
+      <div class="hero-meta">
+        <div><b data-es="Modalidad" data-en="Format">Modalidad</b><span data-es="Presencial" data-en="In person">Presencial</span></div>
+        <div><b data-es="Lugar" data-en="Location">Lugar</b><span data-es="Chile · Sede por confirmar" data-en="Chile · Venue to be announced">Chile · Sede por confirmar</span></div>
+        <div><b data-es="Fecha" data-en="Date">Fecha</b><span data-es="2027 · Próximamente" data-en="2027 · Coming soon">2027 · Próximamente</span></div>
+      </div>
+      <div class="actions"><a class="btn btn-primary" href="#participar" data-es="Participa en IMMCE 2027" data-en="Attend IMMCE 2027">Participa en IMMCE 2027</a><a class="btn btn-outline" href="#programa" data-es="Explorar el workshop" data-en="Explore the workshop">Explorar el workshop</a></div>
+    </div>
+    <div class="visual" aria-label="Ilustración abstracta de una estructura atómica">
+      <div class="orb"><i class="atom a1"></i><i class="atom a2"></i><i class="atom a3"></i><i class="atom a4"></i><i class="atom a5"></i></div>
+      <div class="visual-label">Materials · Modeling · Extreme conditions</div>
+    </div>
+  </div>
+</section>
+<section class="section" id="evento">
+  <div class="wrap about-grid">
+    <div><div class="kicker" data-es="Sobre el workshop" data-en="About the workshop">Sobre el workshop</div><h2 class="section-title" data-es="La ciencia de materiales frente a nuevos desafíos." data-en="Materials science facing new challenges.">La ciencia de materiales frente a nuevos desafíos.</h2>
+    <p class="lead" data-es="IMMCE reúne a investigadores, estudiantes y profesionales interesados en comprender y diseñar materiales sometidos a condiciones extremas, promoviendo el diálogo entre enfoques experimentales, teóricos y computacionales." data-en="IMMCE brings together researchers, students and professionals interested in understanding and designing materials under extreme conditions, fostering dialogue across experimental, theoretical and computational approaches.">IMMCE reúne a investigadores, estudiantes y profesionales interesados en comprender y diseñar materiales sometidos a condiciones extremas, promoviendo el diálogo entre enfoques experimentales, teóricos y computacionales.</p>
+    <p data-es="La tercera edición busca fortalecer la colaboración científica y abrir oportunidades para compartir resultados, discutir desafíos y conectar distintas comunidades de investigación." data-en="The third edition aims to strengthen scientific collaboration and create opportunities to share results, discuss challenges and connect research communities.">La tercera edición busca fortalecer la colaboración científica y abrir oportunidades para compartir resultados, discutir desafíos y conectar distintas comunidades de investigación.</p></div>
+    <div class="about-panel"><div class="eyebrow">IMMCE · 2027</div><h3 data-es="Un encuentro interdisciplinario" data-en="An interdisciplinary meeting">Un encuentro interdisciplinario</h3><p data-es="Desde la caracterización experimental hasta las simulaciones atomísticas y multiescala, el workshop propone una mirada integrada a los materiales y su comportamiento en entornos exigentes." data-en="From experimental characterization to atomistic and multiscale simulations, the workshop offers an integrated view of materials and their behavior in demanding environments.">Desde la caracterización experimental hasta las simulaciones atomísticas y multiescala, el workshop propone una mirada integrada a los materiales y su comportamiento en entornos exigentes.</p></div>
+  </div>
+</section>
+<section class="section section-soft" id="tematicas">
+  <div class="wrap"><div class="section-head"><div class="kicker" data-es="Áreas de interés" data-en="Areas of interest">Áreas de interés</div><h2 class="section-title" data-es="Temáticas científicas" data-en="Scientific topics">Temáticas científicas</h2><p class="lead" data-es="Ejes temáticos preliminares. La lista podrá ajustarse por el comité científico." data-en="Preliminary topics. This list may be updated by the scientific committee.">Ejes temáticos preliminares. La lista podrá ajustarse por el comité científico.</p></div>
+  <div class="topics">
+    <article class="topic"><span class="num">01 / MATERIALS</span><h3 data-es="Materiales avanzados" data-en="Advanced materials">Materiales avanzados</h3><p data-es="Aleaciones, materiales funcionales, compuestos y materiales emergentes." data-en="Alloys, functional materials, composites and emerging materials.">Aleaciones, materiales funcionales, compuestos y materiales emergentes.</p></article>
+    <article class="topic"><span class="num">02 / EXTREMES</span><h3 data-es="Condiciones extremas" data-en="Extreme conditions">Condiciones extremas</h3><p data-es="Altas presiones, temperaturas, impacto, radiación y ambientes severos." data-en="High pressures, temperatures, impact, radiation and harsh environments.">Altas presiones, temperaturas, impacto, radiación y ambientes severos.</p></article>
+    <article class="topic"><span class="num">03 / MODELING</span><h3 data-es="Modelamiento computacional" data-en="Computational modeling">Modelamiento computacional</h3><p data-es="Simulación atomística, dinámica molecular, métodos multiescala y aprendizaje automático." data-en="Atomistic simulation, molecular dynamics, multiscale methods and machine learning.">Simulación atomística, dinámica molecular, métodos multiescala y aprendizaje automático.</p></article>
+    <article class="topic"><span class="num">04 / MECHANICS</span><h3 data-es="Mecánica y deformación" data-en="Mechanics and deformation">Mecánica y deformación</h3><p data-es="Respuesta mecánica, defectos, fractura, plasticidad y mecanismos de deformación." data-en="Mechanical response, defects, fracture, plasticity and deformation mechanisms.">Respuesta mecánica, defectos, fractura, plasticidad y mecanismos de deformación.</p></article>
+    <article class="topic"><span class="num">05 / EXPERIMENTS</span><h3 data-es="Técnicas experimentales" data-en="Experimental techniques">Técnicas experimentales</h3><p data-es="Síntesis, caracterización, microscopía y validación de modelos." data-en="Synthesis, characterization, microscopy and model validation.">Síntesis, caracterización, microscopía y validación de modelos.</p></article>
+    <article class="topic"><span class="num">06 / MULTIPHYSICS</span><h3 data-es="Fenómenos multifísicos" data-en="Multiphysics phenomena">Fenómenos multifísicos</h3><p data-es="Acoplamiento termo-mecánico, transformaciones de fase y transporte." data-en="Thermo-mechanical coupling, phase transformations and transport.">Acoplamiento termo-mecánico, transformaciones de fase y transporte.</p></article>
+  </div></div>
+</section>
+<section class="section section-dark" id="programa">
+  <div class="wrap"><div class="section-head"><div class="kicker" data-es="Agenda académica" data-en="Academic agenda">Agenda académica</div><h2 class="section-title" data-es="Programa científico" data-en="Scientific program">Programa científico</h2><p class="lead" data-es="Próximamente publicaremos las conferencias, sesiones temáticas, presentaciones orales y bloques de discusión." data-en="Conference talks, thematic sessions, oral presentations and discussion blocks will be published soon.">Próximamente publicaremos las conferencias, sesiones temáticas, presentaciones orales y bloques de discusión.</p></div>
+  <div class="placeholder"><strong data-es="Programa en preparación" data-en="Program coming soon">Programa en preparación</strong><span data-es="La agenda detallada estará disponible cuando se confirmen las fechas, salas y actividades." data-en="The detailed agenda will be available once dates, rooms and activities are confirmed.">La agenda detallada estará disponible cuando se confirmen las fechas, salas y actividades.</span></div></div>
+</section>
+<section class="section" id="ponentes">
+  <div class="wrap"><div class="section-head"><div class="kicker" data-es="Comunidad científica" data-en="Scientific community">Comunidad científica</div><h2 class="section-title" data-es="Ponentes e invitados" data-en="Speakers and guests">Ponentes e invitados</h2><p class="lead" data-es="Conoce a los especialistas que compartirán sus investigaciones y experiencias en IMMCE 2027." data-en="Meet the experts who will share their research and experience at IMMCE 2027.">Conoce a los especialistas que compartirán sus investigaciones y experiencias en IMMCE 2027.</p></div>
+  <div class="placeholder"><strong data-es="Invitados por anunciar" data-en="Speakers to be announced">Invitados por anunciar</strong><span data-es="Los perfiles, fotografías y afiliaciones se incorporarán una vez confirmados por la organización." data-en="Profiles, photographs and affiliations will be added once confirmed by the organizers.">Los perfiles, fotografías y afiliaciones se incorporarán una vez confirmados por la organización.</span></div></div>
+</section>
+<section class="section section-soft" id="participar">
+  <div class="wrap"><div class="section-head"><div class="kicker" data-es="Sé parte de IMMCE" data-en="Be part of IMMCE">Sé parte de IMMCE</div><h2 class="section-title" data-es="Participa y comparte tu investigación." data-en="Attend and share your research.">Participa y comparte tu investigación.</h2><p class="lead" data-es="Estamos preparando los sistemas de inscripción y recepción de resúmenes. Los enlaces se habilitarán cuando se definan las condiciones de participación." data-en="Registration and abstract submission systems are being prepared. Links will be enabled once participation details are finalized.">Estamos preparando los sistemas de inscripción y recepción de resúmenes. Los enlaces se habilitarán cuando se definan las condiciones de participación.</p></div>
+  <div class="cards">
+    <article class="card" style="background:#fff;border-color:var(--line);color:var(--ink)"><div class="card-icon">01</div><h3 data-es="Inscripción" data-en="Registration">Inscripción</h3><p data-es="Próximamente: formulario de registro para asistentes, estudiantes e investigadores." data-en="Coming soon: registration form for attendees, students and researchers.">Próximamente: formulario de registro para asistentes, estudiantes e investigadores.</p></article>
+    <article class="card" style="background:#fff;border-color:var(--line);color:var(--ink)"><div class="card-icon">02</div><h3 data-es="Envío de abstracts" data-en="Abstract submission">Envío de abstracts</h3><p data-es="Próximamente: instrucciones, fechas límite y plataforma para enviar contribuciones." data-en="Coming soon: guidelines, deadlines and platform to submit contributions.">Próximamente: instrucciones, fechas límite y plataforma para enviar contribuciones.</p></article>
+    <article class="card" style="background:#fff;border-color:var(--line);color:var(--ink)"><div class="card-icon">03</div><h3 data-es="Certificados" data-en="Certificates">Certificados</h3><p data-es="El acceso a certificados de asistencia y presentación se habilitará después del evento." data-en="Access to attendance and presentation certificates will be enabled after the event.">El acceso a certificados de asistencia y presentación se habilitará después del evento.</p></article>
+  </div>
+  <p class="notice" data-es="Nota: esta primera versión es informativa. Los formularios y la emisión de certificados aún no están conectados a una base de datos." data-en="Note: this first version is informational. Forms and certificate issuing are not yet connected to a database.">Nota: esta primera versión es informativa. Los formularios y la emisión de certificados aún no están conectados a una base de datos.</p>
+  </div>
+</section>
+<section class="section" id="recursos">
+  <div class="wrap"><div class="cta"><div><div class="eyebrow" data-es="Memoria del evento" data-en="Event archive">Memoria del evento</div><h2 data-es="Galería y publicaciones" data-en="Gallery and publications">Galería y publicaciones</h2><p data-es="Fotografías, actas, libros de resúmenes y material del workshop estarán disponibles aquí." data-en="Photographs, proceedings, abstract books and workshop materials will be available here.">Fotografías, actas, libros de resúmenes y material del workshop estarán disponibles aquí.</p></div><a class="btn btn-primary" href="#contacto" data-es="Consultar novedades" data-en="Request updates">Consultar novedades</a></div></div>
+</section>
+</main>
+<footer id="contacto">
+  <div class="wrap"><div class="footer-grid">
+    <div><div class="footer-brand">IMMCE 2027</div><p data-es="Tercer Workshop de Investigación y Modelamiento en Materiales en Condiciones Extremas." data-en="Third Workshop on Research and Modeling of Materials under Extreme Conditions.">Tercer Workshop de Investigación y Modelamiento en Materiales en Condiciones Extremas.</p></div>
+    <div><h4 data-es="Explorar" data-en="Explore">Explorar</h4><div class="footer-links"><a href="#evento" data-es="El evento" data-en="The event">El evento</a><a href="#tematicas" data-es="Temáticas" data-en="Topics">Temáticas</a><a href="#programa" data-es="Programa" data-en="Program">Programa</a><a href="#ponentes" data-es="Ponentes" data-en="Speakers">Ponentes</a></div></div>
+    <div><h4 data-es="Organización" data-en="Organization">Organización</h4><p data-es="Chile · 2027<br>Correo de contacto por definir" data-en="Chile · 2027<br>Contact email to be announced">Chile · 2027<br>Correo de contacto por definir</p></div>
+  </div><div class="copyright"><span>© 2027 IMMCE · <span data-es="Todos los derechos reservados." data-en="All rights reserved.">Todos los derechos reservados.</span></span><span>Materials · Modeling · Extreme Conditions</span></div></div>
+</footer>
+<script>
+const langBtn=document.getElementById('langBtn');
+let lang='es';
+function setLanguage(next){
+  lang=next;document.documentElement.lang=lang;
+  document.querySelectorAll('[data-es]').forEach(el=>{const value=el.getAttribute('data-'+lang);if(value!==null)el.innerHTML=value});
+  langBtn.textContent=lang==='es'?'EN':'ES';
+  langBtn.setAttribute('aria-label',lang==='es'?'Switch to English':'Cambiar a español');
+  document.getElementById('menuBtn').setAttribute('aria-label',lang==='es'?'Abrir menú':'Open menu');
+}
+langBtn.addEventListener('click',()=>setLanguage(lang==='es'?'en':'es'));
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('open'));
+document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
+</script>
+</body>
+</html>
