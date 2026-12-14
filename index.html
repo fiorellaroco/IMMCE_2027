@@ -24,6 +24,15 @@ footer{background:#04101e;color:#b4c5d3;padding:48px 0 24px}.footer-grid{display
 .notice{font-size:.82rem;color:#617387;margin-top:16px}
 @media(max-width:900px){.navlinks{display:none;position:absolute;left:0;right:0;top:76px;background:#071629;padding:20px 24px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid #294158}.navlinks.open{display:flex}.menu{display:block}.hero-grid,.about-grid{grid-template-columns:1fr}.hero{min-height:auto}.hero-grid{padding:72px 0 50px}.visual{height:290px}.orb{width:220px;height:220px}.topics,.cards{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.wrap{width:min(var(--max),calc(100% - 32px))}.nav{height:68px}.brand{font-size:1.08rem}.brand-mark{width:34px;height:34px}.navlinks{top:68px}.hero-grid{padding:62px 0 40px}.hero h1{font-size:3.1rem}.visual{height:230px}.orb{width:185px;height:185px}.section{padding:64px 0}.topics,.cards,.footer-grid{grid-template-columns:1fr}.cta{padding:27px;align-items:flex-start;flex-direction:column}.copyright{flex-direction:column}}
+
+.identity-strip{display:flex;align-items:center;gap:22px;margin-top:38px;padding-top:22px;border-top:1px solid rgba(164,232,236,.2);max-width:570px}
+.identity-logo{display:flex;align-items:center;gap:11px;min-width:0}
+.identity-logo img{display:block;object-fit:contain;background:#fff;border-radius:7px;padding:5px}
+.identity-gimm img{width:58px;height:58px}
+.identity-ucm img{width:148px;height:58px}
+.identity-logo span{display:block;color:#c4d4e0;font-size:.68rem;line-height:1.3;max-width:100px}
+.identity-separator{height:42px;width:1px;background:rgba(164,232,236,.25)}
+@media(max-width:600px){.identity-strip{gap:12px;flex-wrap:wrap;margin-top:28px}.identity-gimm img{width:48px;height:48px}.identity-ucm img{width:122px;height:48px}.identity-logo span{font-size:.62rem;max-width:85px}}
 </style>
 </head>
 <body>
@@ -47,14 +56,19 @@ footer{background:#04101e;color:#b4c5d3;padding:48px 0 24px}.footer-grid{display
     <div>
       <div class="eyebrow" data-es="Tercer Workshop · Chile · 2027" data-en="Third Workshop · Chile · 2027">Tercer Workshop · Chile · 2027</div>
       <h1>IMMCE<span> 2027</span></h1>
-      <h2 data-es="Investigación y Modelamiento en Materiales en Condiciones Extremas" data-en="Research and Modeling of Materials under Extreme Conditions">Investigación y Modelamiento en Materiales en Condiciones Extremas</h2>
+      <h2 data-es="Investigación y Modelamiento de Materiales en Condiciones Extremas" data-en="Research and Modeling of Materials under Extreme Conditions">Investigación y Modelamiento de Materiales en Condiciones Extremas</h2>
       <p data-es="Un espacio de encuentro para compartir avances, metodologías y nuevas perspectivas en ciencia de materiales, experimentación y modelamiento computacional." data-en="A meeting space to share advances, methodologies and new perspectives in materials science, experimentation and computational modeling.">Un espacio de encuentro para compartir avances, metodologías y nuevas perspectivas en ciencia de materiales, experimentación y modelamiento computacional.</p>
       <div class="hero-meta">
         <div><b data-es="Modalidad" data-en="Format">Modalidad</b><span data-es="Presencial" data-en="In person">Presencial</span></div>
-        <div><b data-es="Lugar" data-en="Location">Lugar</b><span data-es="Chile · Sede por confirmar" data-en="Chile · Venue to be announced">Chile · Sede por confirmar</span></div>
+        <div><b data-es="Lugar" data-en="Location">Lugar</b><span data-es="Universidad Católica del Maule · Talca, Chile" data-en="Universidad Católica del Maule · Talca, Chile">Universidad Católica del Maule · Talca, Chile</span></div>
         <div><b data-es="Fecha" data-en="Date">Fecha</b><span data-es="2027 · Próximamente" data-en="2027 · Coming soon">2027 · Próximamente</span></div>
       </div>
       <div class="actions"><a class="btn btn-primary" href="#participar" data-es="Participa en IMMCE 2027" data-en="Attend IMMCE 2027">Participa en IMMCE 2027</a><a class="btn btn-outline" href="#programa" data-es="Explorar el workshop" data-en="Explore the workshop">Explorar el workshop</a></div>
+      <div class="identity-strip" aria-label="Instituciones participantes">
+        <div class="identity-logo identity-gimm"><img src="assets/logos/logo-gimm.png" alt="GIMM — Grupo de Investigación en Modelado de Materiales"><span data-es="Grupo organizador" data-en="Organizing group">Grupo organizador</span></div>
+        <div class="identity-separator"></div>
+        <div class="identity-logo identity-ucm"><img src="assets/logos/logo-ucm.png" alt="Universidad Católica del Maule"><span data-es="Institución anfitriona" data-en="Host institution">Institución anfitriona</span></div>
+      </div>
     </div>
     <div class="visual" aria-label="Ilustración abstracta de una estructura atómica">
       <div class="orb"><i class="atom a1"></i><i class="atom a2"></i><i class="atom a3"></i><i class="atom a4"></i><i class="atom a5"></i></div>
@@ -65,7 +79,7 @@ footer{background:#04101e;color:#b4c5d3;padding:48px 0 24px}.footer-grid{display
 <section class="section" id="evento">
   <div class="wrap about-grid">
     <div><div class="kicker" data-es="Sobre el workshop" data-en="About the workshop">Sobre el workshop</div><h2 class="section-title" data-es="La ciencia de materiales frente a nuevos desafíos." data-en="Materials science facing new challenges.">La ciencia de materiales frente a nuevos desafíos.</h2>
-    <p class="lead" data-es="IMMCE reúne a investigadores, estudiantes y profesionales interesados en comprender y diseñar materiales sometidos a condiciones extremas, promoviendo el diálogo entre enfoques experimentales, teóricos y computacionales." data-en="IMMCE brings together researchers, students and professionals interested in understanding and designing materials under extreme conditions, fostering dialogue across experimental, theoretical and computational approaches.">IMMCE reúne a investigadores, estudiantes y profesionales interesados en comprender y diseñar materiales sometidos a condiciones extremas, promoviendo el diálogo entre enfoques experimentales, teóricos y computacionales.</p>
+    <p class="lead" data-es="IMMCE reúne a investigadores, estudiantes y profesionales interesados en comprender y diseñar materiales sometidos a condiciones extremas, promoviendo el diálogo entre enfoques teóricos y computacionales." data-en="IMMCE brings together researchers, students and professionals interested in understanding and designing materials under extreme conditions, fostering dialogue across experimental, theoretical and computational approaches.">IMMCE reúne a investigadores, estudiantes y profesionales interesados en comprender y diseñar materiales sometidos a condiciones extremas, promoviendo el diálogo entre enfoques experimentales, teóricos y computacionales.</p>
     <p data-es="La tercera edición busca fortalecer la colaboración científica y abrir oportunidades para compartir resultados, discutir desafíos y conectar distintas comunidades de investigación." data-en="The third edition aims to strengthen scientific collaboration and create opportunities to share results, discuss challenges and connect research communities.">La tercera edición busca fortalecer la colaboración científica y abrir oportunidades para compartir resultados, discutir desafíos y conectar distintas comunidades de investigación.</p></div>
     <div class="about-panel"><div class="eyebrow">IMMCE · 2027</div><h3 data-es="Un encuentro interdisciplinario" data-en="An interdisciplinary meeting">Un encuentro interdisciplinario</h3><p data-es="Desde la caracterización experimental hasta las simulaciones atomísticas y multiescala, el workshop propone una mirada integrada a los materiales y su comportamiento en entornos exigentes." data-en="From experimental characterization to atomistic and multiscale simulations, the workshop offers an integrated view of materials and their behavior in demanding environments.">Desde la caracterización experimental hasta las simulaciones atomísticas y multiescala, el workshop propone una mirada integrada a los materiales y su comportamiento en entornos exigentes.</p></div>
   </div>
@@ -77,8 +91,6 @@ footer{background:#04101e;color:#b4c5d3;padding:48px 0 24px}.footer-grid{display
     <article class="topic"><span class="num">02 / EXTREMES</span><h3 data-es="Condiciones extremas" data-en="Extreme conditions">Condiciones extremas</h3><p data-es="Altas presiones, temperaturas, impacto, radiación y ambientes severos." data-en="High pressures, temperatures, impact, radiation and harsh environments.">Altas presiones, temperaturas, impacto, radiación y ambientes severos.</p></article>
     <article class="topic"><span class="num">03 / MODELING</span><h3 data-es="Modelamiento computacional" data-en="Computational modeling">Modelamiento computacional</h3><p data-es="Simulación atomística, dinámica molecular, métodos multiescala y aprendizaje automático." data-en="Atomistic simulation, molecular dynamics, multiscale methods and machine learning.">Simulación atomística, dinámica molecular, métodos multiescala y aprendizaje automático.</p></article>
     <article class="topic"><span class="num">04 / MECHANICS</span><h3 data-es="Mecánica y deformación" data-en="Mechanics and deformation">Mecánica y deformación</h3><p data-es="Respuesta mecánica, defectos, fractura, plasticidad y mecanismos de deformación." data-en="Mechanical response, defects, fracture, plasticity and deformation mechanisms.">Respuesta mecánica, defectos, fractura, plasticidad y mecanismos de deformación.</p></article>
-    <article class="topic"><span class="num">05 / EXPERIMENTS</span><h3 data-es="Técnicas experimentales" data-en="Experimental techniques">Técnicas experimentales</h3><p data-es="Síntesis, caracterización, microscopía y validación de modelos." data-en="Synthesis, characterization, microscopy and model validation.">Síntesis, caracterización, microscopía y validación de modelos.</p></article>
-    <article class="topic"><span class="num">06 / MULTIPHYSICS</span><h3 data-es="Fenómenos multifísicos" data-en="Multiphysics phenomena">Fenómenos multifísicos</h3><p data-es="Acoplamiento termo-mecánico, transformaciones de fase y transporte." data-en="Thermo-mechanical coupling, phase transformations and transport.">Acoplamiento termo-mecánico, transformaciones de fase y transporte.</p></article>
   </div></div>
 </section>
 <section class="section section-dark" id="programa">
