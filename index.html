@@ -68,7 +68,13 @@ header{position:sticky;top:0;z-index:20;background:rgba(7,22,41,.94);backdrop-fi
 
 .cta{background:linear-gradient(110deg,#0b223b,#123b59);border-radius:18px;padding:38px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:24px}.cta h2{margin:0 0 8px;font-size:2rem}.cta p{margin:0;color:#c0d1df}
 
-footer{background:#04101e;color:#b4c5d3;padding:48px 0 24px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}.footer-brand{font-size:1.35rem;color:#fff;font-weight:850;letter-spacing:.08em}.footer-grid h4{color:#fff;margin:0 0 12px}.footer-grid p,.footer-grid a{font-size:.88rem;color:#a9bac8}.footer-links{display:grid;gap:7px}.copyright{border-top:1px solid #203448;margin-top:32px;padding-top:18px;font-size:.78rem;color:#8297a9;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+footer{background:#04101e;color:#b4c5d3;padding:48px 0 24px}.footer-grid{display:grid;grid-template-columns:1.3fr .8fr 1fr .9fr;gap:26px}
+.footer-support p{margin:0 0 12px}
+.footer-support-logo{display:inline-flex;align-items:center;justify-content:center;background:#fff;border-radius:8px;padding:9px 12px;max-width:180px;min-height:66px;transition:transform .2s ease,opacity .2s ease}
+.footer-support-logo:hover{transform:translateY(-2px);opacity:.9}
+.footer-support-logo:focus-visible{outline:2px solid #20bfcb;outline-offset:4px}
+.footer-support-logo img{display:block;width:100%;max-width:150px;height:48px;object-fit:contain}
+.footer-support-note{font-size:.82rem;color:#a9bac8;line-height:1.5;margin-top:12px!important}.footer-brand{font-size:1.35rem;color:#fff;font-weight:850;letter-spacing:.08em}.footer-grid h4{color:#fff;margin:0 0 12px}.footer-grid p,.footer-grid a{font-size:.88rem;color:#a9bac8}.footer-links{display:grid;gap:7px}.copyright{border-top:1px solid #203448;margin-top:32px;padding-top:18px;font-size:.78rem;color:#8297a9;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 
 .notice{font-size:.82rem;color:#617387;margin-top:16px}
 
@@ -82,6 +88,7 @@ footer{background:#04101e;color:#b4c5d3;padding:48px 0 24px}.footer-grid{display
 
 \#participar .notice{ max-width:820px; margin:22px auto 0; text-align:center; }
 
+@media(max-width:900px){.footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){#participar .cards{grid-template-columns:1fr;max-width:440px}}
 
 
@@ -409,6 +416,13 @@ footer{background:#04101e;color:#b4c5d3;padding:48px 0 24px}.footer-grid{display
     <div><h4 data-es="Explorar" data-en="Explore">Explorar</h4><div class="footer-links"><a href="#evento" data-es="El evento" data-en="The event">El evento</a><a href="#tematicas" data-es="Temáticas" data-en="Topics">Temáticas</a><a href="#programa" data-es="Programa" data-en="Program">Programa</a><a href="#ponentes" data-es="Ponentes" data-en="Speakers">Ponentes</a></div></div>
 
     <div><h4 data-es="Organización" data-en="Organization">Organización</h4><p data-es="Chile · 2027<br>aprada@ucm.cl<br>fvalencia@ucm.cl<br>fiorella.roco@alumnos.ucm.cl" data-en="Chile · 2027<br>aprada@ucm.cl<br>fvalencia@ucm.cl<br>fiorella.roco@alumnos.ucm.cl">Chile · 2027<br>aprada@ucm.cl<br>fvalencia@ucm.cl<br>fiorella.roco@alumnos.ucm.cl</p></div>
+    <div class="footer-support">
+      <h4 data-es="Agradecimientos" data-en="Acknowledgements">Agradecimientos</h4>
+      <a class="footer-support-logo" href="https://anid.cl" target="_blank" rel="noopener noreferrer" aria-label="Visitar el sitio web de ANID">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw3-Bm-hn4bgAY7ZH3yC6UVE7ud92trproRE3jZ8LcycQiZqc9Pk61p29Pn5P4huVPkkOkAgC2UTZRxijbt4GbX4YBrOV_QKMqeN0Uag&s=10" alt="ANID — Agencia Nacional de Investigación y Desarrollo" loading="lazy">
+      </a>
+      <p class="footer-support-note" data-es="Agradecemos a la Agencia Nacional de Investigación y Desarrollo (ANID) por su apoyo." data-en="We thank the National Agency for Research and Development (ANID) for its support.">Agradecemos a la Agencia Nacional de Investigación y Desarrollo (ANID) por su apoyo.</p>
+    </div>
 
   </div><div class="copyright"><span>© 2027 IMMCE · <span data-es="Todos los derechos reservados." data-en="All rights reserved.">Todos los derechos reservados.</span></span><span>Materials · Modeling · Extreme Conditions</span></div></div>
 
