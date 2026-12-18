@@ -112,7 +112,37 @@ footer{background:#04101e;color:#b4c5d3;padding:48px 0 24px}.footer-grid{display
 
 .identity-separator{height:42px;width:1px;background:rgba(164,232,236,.25)}
 
-@media(max-width:600px){.identity-strip{gap:12px;flex-wrap:wrap;margin-top:28px}.identity-gimm img{width:60px;height:60px}.identity-ucm img{width:145px;height:60px}.identity-logo span{font-size:.62rem;max-width:85px}}
+@media(max-width:600px){
+.identity-strip{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  align-items:start;
+  justify-items:center;
+  gap:12px;
+  margin-top:28px;
+  padding-top:20px;
+  width:100%;
+}
+.identity-logo{
+  width:100%;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+  align-items:center;
+  gap:8px;
+}
+.identity-separator{display:none}
+.identity-gimm img{width:68px;height:68px}
+.identity-ucm img{width:min(100%,145px);height:60px}
+.identity-logo span{
+  max-width:145px;
+  width:100%;
+  text-align:center;
+  font-size:.64rem;
+  line-height:1.3;
+}
+}
 
 
 
@@ -206,7 +236,7 @@ footer{background:#04101e;color:#b4c5d3;padding:48px 0 24px}.footer-grid{display
 
         <div><b data-es="Lugar" data-en="Location">Lugar</b><span data-es="Universidad Católica del Maule · Talca, Chile" data-en="Universidad Católica del Maule · Talca, Chile">Universidad Católica del Maule · Talca, Chile</span></div>
 
-        <div><b data-es="Fecha" data-en="Date">Fecha</b><span data-es="2027 · Enero 20 - 22 " data-en="2027 · January 20–22">2027 · January 20–22</span></div>
+        <div><b data-es="Fecha" data-en="Date">Fecha</b><span data-es="2027 · Enero 20 - 22 " data-en="2027 · January 20–22">2027 · Enero 20–22</span></div>
 
       </div>
 
@@ -228,7 +258,7 @@ footer{background:#04101e;color:#b4c5d3;padding:48px 0 24px}.footer-grid{display
 
       <div class="orb"><i class="atom a1"></i><i class="atom a2"></i><i class="atom a3"></i><i class="atom a4"></i><i class="atom a5"></i></div>
 
-      <div class="visual-label">Materials · Modeling · Extreme conditions</div>
+      <div class="visual-label" data-es="MATERIALES · MODELAMIENTO · CONDICIONES EXTREMAS" data-en="MATERIALS · MODELING · EXTREME CONDITIONS">MATERIALES · MODELAMIENTO · CONDICIONES EXTREMAS</div>
 
     </div>
 
@@ -396,7 +426,7 @@ function setLanguage(next) {
   document.documentElement.lang = lang;
 
   document.querySelectorAll('[data-es][data-en]').forEach((el) => {
-    el.textContent = el.getAttribute(`data-${lang}`);
+    el.innerHTML = el.getAttribute(`data-${lang}`);
   });
 
   langBtn.textContent = lang === 'es' ? 'EN' : 'ES';
